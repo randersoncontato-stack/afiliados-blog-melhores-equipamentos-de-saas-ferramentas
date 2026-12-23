@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "name": "Gestão e Produtividade SaaS",
+      "slug": "gestao-e-produtividade-saas",
+      "description": "Descubra as melhores ferramentas SaaS de gestão de projetos, automação e produtividade para otimizar fluxos de trabalho corporativos.",
+      "subcategories": [
+        {
+          "name": "Gestão de Projetos e Tarefas",
+          "slug": "gestao-de-projetos-e-tarefas",
+          "description": "Software e plataformas SaaS para organização de equipes, controle de prazos e gestão ágil de projetos.",
+          "articles": [
+            {
+              "title": "Os Melhores Equipamentos de SaaS e Ferramentas para Escalar seu Negócio em 2026",
+              "slug": "guia-completo"
+            }
+          ]
+        },
+        {
+          "name": "Automação de Processos",
+          "slug": "automacao-de-processos",
+          "description": "Ferramentas SaaS de integração e automação para eliminar tarefas repetitivas e escalar operações.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Marketing e Vendas SaaS",
+      "slug": "marketing-e-vendas-saas",
+      "description": "Equipamentos e softwares SaaS essenciais para impulsionar estratégias de marketing digital, CRM e conversão de vendas.",
+      "subcategories": [
+        {
+          "name": "CRM e Gestão de Vendas",
+          "slug": "crm-e-gestao-de-vendas",
+          "description": "Plataformas SaaS de CRM para otimizar o funil de vendas, relacionamento com clientes e fechamento de negócios.",
+          "articles": []
+        },
+        {
+          "name": "Marketing Digital e SEO",
+          "slug": "marketing-digital-e-seo",
+          "description": "Ferramentas SaaS focadas em tráfego orgânico, campanhas de e-mail marketing e análise de audiência.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Finanças e Operações SaaS",
+      "slug": "financas-e-operacoes-saas",
+      "description": "Soluções em nuvem e softwares SaaS para controle financeiro, faturamento recorrente e gestão administrativa.",
+      "subcategories": [
+        {
+          "name": "Gestão Financeira e Faturamento",
+          "slug": "gestao-financeira-e-faturamento",
+          "description": "Sistemas SaaS para controle de fluxo de caixa, emissão de notas fiscais e gestão de assinaturas.",
+          "articles": []
+        },
+        {
+          "name": "Segurança e Infraestrutura",
+          "slug": "seguranca-e-infraestrutura",
+          "description": "Ferramentas SaaS de segurança de dados, backups em nuvem e infraestrutura de TI para empresas.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
